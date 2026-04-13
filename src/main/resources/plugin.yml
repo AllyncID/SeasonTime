@@ -1,0 +1,26 @@
+name: Season-Time
+version: '${project.version}'
+main: me.allync.seasontime.SeasonTimePlugin
+api-version: '1.21'
+folia-supported: true
+prefix: Season-Time
+authors: [Allync]
+softdepend: [PlaceholderAPI]
+description: Track season runtime per server on Paper and Folia.
+
+commands:
+  seasontime:
+    description: Main command for Season-Time
+    aliases: [season-time, season, st, hiveseason, hs]
+    usage: /seasontime <reload|list|addserver|removeserver|reset|set>
+    permission: seasontime.admin
+
+permissions:
+  seasontime.admin:
+    description: Allows managing season timers
+    default: op
+  hiveseason.admin:
+    description: Legacy permission alias for Season-Time
+    default: false
+    children:
+      seasontime.admin: true

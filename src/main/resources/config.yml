@@ -1,0 +1,50 @@
+servers:
+  survival:
+    start-time: 0
+  skyblock:
+    start-time: 0
+  oneblock:
+    start-time: 0
+  vanilla:
+    start-time: 0
+
+formats:
+  with-months: "%months% Months, %days% Days"
+  days-only: "%days% Days, %hours% Hours"
+
+messages:
+  no-permission: "You do not have permission to use this command."
+  reload-success: "Season-Time configuration reloaded successfully."
+  no-servers: "No servers are currently registered."
+  server-list: "Registered servers: %servers%"
+  usage-addserver: "Usage: /seasontime addserver <server>"
+  invalid-server-name: "Invalid server name. Use letters, numbers, '_' or '-'."
+  server-already-exists: "Server %server% already exists."
+  server-added: "Server %server% was added successfully."
+  usage-removeserver: "Usage: /seasontime removeserver <server>"
+  server-removed: "Server %server% was removed successfully."
+  usage-reset: "Usage: /seasontime reset <server>"
+  server-reset: "Season timer for %server% was reset to now."
+  usage-set: "Usage: /seasontime set <server> <time>"
+  invalid-time-format: "Invalid time format. Example: 1mo2d5h30m."
+  server-set: "Season %server% was set as if it started %time% ago."
+  server-not-found: "Server %server% was not found."
+  not-started: "Season has not started yet."
+  unknown-server: "Server not found."
+
+help:
+  header: "--- Season-Time Help ---"
+  lines:
+    - "/st list - Show all registered servers"
+    - "/st addserver <server> - Add a new server to the config"
+    - "/st removeserver <server> - Remove a server from the config"
+    - "/st reset <server> - Reset a server timer to now"
+    - "/st set <server> <time> - Set elapsed season time"
+    - "/st reload - Reload the config"
+
+logs:
+  enabled: "Season-Time enabled on %platform%."
+  disabled: "Season-Time disabled."
+  command-missing: "Command 'seasontime' is missing from plugin.yml."
+  placeholder-missing: "PlaceholderAPI was not found. Placeholders will stay disabled."
+  placeholder-registered: "PlaceholderAPI found. Season-Time placeholders registered successfully."
